@@ -1,0 +1,51 @@
+## Send a useful report
+
+If something does not work, open an [issue](https://github.com/zqqqqx/cutline/issues/new/choose) and attach the log:
+
+**Settings → About Cutline → Export log**
+
+The file covers the last 24 hours. It contains your Cutline version, system, graphics card and what Cutline did – but no project names, no file paths and no keys. After a crash, Cutline offers the same export at the next start.
+
+## Playback
+
+**The preview stutters with large files.**
+Check that **Settings → Performance → Use proxies for large videos** is on, and give the proxy a moment: the thin line at the bottom of the clip shows what is ready. A smaller proxy quality (*Fast · 540p*) plays more smoothly on slower computers.
+
+**The picture gets blurry while playing.**
+That is the automatic preview quality (½ or ¼ in the player). It keeps playback smooth when the computer is busy and returns to full when you stop. Switch it off under **Settings → Performance** if you prefer. The export is never affected.
+
+**A clip shows "missing".**
+The file was moved, renamed or is on a drive that is not connected. Use **Menu → Relink media**.
+
+## Export
+
+**Hardware encoding is not offered or fails.**
+Update your graphics driver – Cutline tells you when an outdated driver is the only reason. Older graphics cards can use the encoder built into Windows: **Settings → Performance → Hardware encoding**. *Software* always works; it is slower but gives the best quality.
+
+**The export is slow.**
+Software encoding uses the processor only. Choose a hardware encoder in the export window if your graphics card has one.
+
+## Captions and AI
+
+**"Generate captions" asks for a model.**
+Download it under **Settings → Models (local AI)**. Parakeet and background removal also need the ONNX Runtime entry from the same page.
+
+**The wrong language is recognized.**
+Set **Language** in the Captions tab by hand. Short clips with little speech are hard to detect.
+
+## Linux
+
+**Cutline says FFmpeg is too old.**
+Cutline needs FFmpeg 7 or newer (8 for Whisper captions). Debian 13 has it; on Ubuntu 24.04 and older, install a newer FFmpeg and make sure it comes first on your `PATH`.
+
+**Transitions look simpler than on Windows.**
+Without a usable graphics card – typical in a virtual machine – shader transitions fall back to a simple one.
+
+## Windows
+
+**"Windows protected your PC" when starting the installer.**
+The installer is not signed with a paid certificate. Choose **More info → Run anyway**. You can compare the download with its `.sha256` file on the release page.
+
+## Start over
+
+**Menu → Tour** and **Menu → Repeat introduction** show the first-start help again. The arrow at the top right of the settings window resets settings to their defaults.

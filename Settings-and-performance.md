@@ -1,0 +1,54 @@
+The gear icon at the top right, or **Menu → Settings**.
+
+## Performance
+
+![Performance settings](https://raw.githubusercontent.com/zqqqqx/cutline/main/docs/images/settings-performance.jpg)
+
+### Proxies
+
+Large recordings – 4K, 60 frames per second, long screen captures – are heavy to play back. With **Use proxies for large videos** on, Cutline builds a lighter copy of each file in the background and plays that instead. Your originals are not touched, and the export always uses them.
+
+- A proxy is built in pieces, starting at the playhead, so it helps within seconds.
+- The thin line at the bottom of a clip shows which parts are ready; **Proxies 2 / 5** at the top of the window shows the overall progress.
+- Building continues after a restart.
+
+**Quality** sets the size of the proxies: *Fast · 540p*, *Balanced · 720p* or *High · 1080p*. Smaller plays more smoothly on slower computers.
+
+### Automatic preview quality
+
+With **Adjust preview quality automatically during playback** on, the preview drops to half or quarter resolution when your computer gets busy, shown as ½ or ¼ in the player, and returns to full when you stop. The export is not affected.
+
+### Hardware encoding
+
+Which encoder exports use. See [Export](Export#hardware-encoding).
+
+### Cache
+
+Proxies, previews and project images. **Clear cache** frees the space; everything is created again when needed. **Clean up** removes old entries on its own after a time you choose.
+
+## General
+
+![General settings](https://raw.githubusercontent.com/zqqqqx/cutline/main/docs/images/settings-general.jpg)
+
+- **Language:** English or German.
+- **Theme:** dark, dark gray, gray, light, or following the system.
+- **Accent color:** the color of buttons, selection and the playhead.
+- **Arrangement:** where media, player and inspector sit. **Timeline across the full width** stretches the timeline below all of them.
+- **Interface:** the size of everything, for small or very large screens.
+
+## The other pages
+
+| Page | What is there |
+|---|---|
+| **Library** | Order, names and visibility of the library categories |
+| **Content** | Content packs on and off, their sources and licenses |
+| **Projects** | Project folder, autosave and backups |
+| **Edit** | Default lengths for images, texts and transitions; frame rate and channels of new projects |
+| **Audio** | Output device |
+| **MCP interface** | See [Automation (MCP)](Automation-MCP) |
+| **Keyboard shortcuts** | See [Keyboard shortcuts](Keyboard-shortcuts) |
+| **Models (local AI)** | See [Installation](Installation#ai-models) |
+| **Updates** | Check for updates, and what changed in each version |
+| **Plugins and accounts** | See [Plugins](Plugins) |
+| **Import** | Which other editors' projects are offered for import |
+| **About Cutline** | Version, licenses and **Export log** |

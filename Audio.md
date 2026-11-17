@@ -1,0 +1,32 @@
+## Volume and fades
+
+Select a clip and open its **Audio** tab: **Volume**, **Fade in** and **Fade out**. For changes over time, set volume keyframes with the diamond next to the value. **Extract audio** puts the sound of a video on its own track, so you can cut picture and sound separately.
+
+Files with several audio tracks – for example a screen recording with game sound and microphone apart – let you choose which track a clip plays.
+
+## Clean up a voice
+
+| Control | Use it for |
+|---|---|
+| **Reduce noise** | Steady background noise such as a fan |
+| **Hum** | Mains hum |
+| **Rumble & wind** | Low rumble, wind on the microphone |
+| **Clicks** | Mouth clicks and crackle |
+| **Enhance voice** | A fuller, clearer voice |
+| **Compressor** | Evens out loud and quiet parts |
+
+Bass and treble, 13 voice changers and loudness normalization to −14 LUFS – the level streaming platforms expect – are in the same tab.
+
+## Music and sound effects
+
+The **Audio** tab on the left has three parts: **Sounds** (included sound effects such as whoosh, riser, impact), **Music** (your own music folder) and **Recordings**. Drag an item onto an audio track. To keep speech clear over music, use [Quick Actions → Lower music under speech](Quick-Actions).
+
+Beat detection marks the beats of a music clip; with snapping on, your cuts catch on to them.
+
+## Record a voiceover
+
+Press <kbd>R</kbd> or the microphone icon above the tracks. After a countdown Cutline records while the video plays, and puts the recording on an audio track at that position.
+
+## Stock music and effects
+
+The Epidemic Sound and Freesound plugins add online libraries to the Audio tab. See [Plugins](Plugins).

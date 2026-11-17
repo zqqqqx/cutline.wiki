@@ -1,0 +1,59 @@
+![The timeline](https://raw.githubusercontent.com/zqqqqx/cutline/main/docs/images/timeline.jpg)
+
+## Tracks
+
+A track holds clips of one kind: video, text, effects or audio. Tracks further up cover the ones below.
+
+- The **+** above the track names adds a track.
+- Dropping a clip onto a track of the wrong kind creates a matching track right there.
+- Drag a track by its name to reorder it. Double-click the name to rename it.
+- The icons next to the name lock a track, hide it, mute it or play it solo.
+
+## Moving around
+
+| Do this | To |
+|---|---|
+| Click in the ruler | Place the playhead (stops playback) |
+| <kbd>Space</kbd> | Play / pause |
+| <kbd>←</kbd> / <kbd>→</kbd> | One frame back / forward |
+| <kbd>Home</kbd> / <kbd>End</kbd> | Jump to the start / end |
+| <kbd>J</kbd> / <kbd>K</kbd> / <kbd>L</kbd> | Play backward / stop / forward; press again to go faster |
+| <kbd>Ctrl</kbd> + mouse wheel | Zoom the timeline |
+
+## Cutting
+
+| Do this | To |
+|---|---|
+| <kbd>Ctrl</kbd>+<kbd>B</kbd> | Split at the playhead |
+| <kbd>Q</kbd> / <kbd>W</kbd> | Delete everything left / right of the playhead in the clip |
+| <kbd>Del</kbd> | Delete the selection |
+| <kbd>Shift</kbd>+<kbd>Del</kbd> | Delete and close the gap |
+| Drag a clip's edge | Trim |
+| <kbd>Ctrl</kbd>+<kbd>C</kbd> / <kbd>X</kbd> / <kbd>V</kbd> / <kbd>D</kbd> | Copy / cut / paste / duplicate |
+| <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>V</kbd> | Paste only the settings of the copied clip (look, sound, animation) |
+| <kbd>V</kbd> | Disable a clip without deleting it |
+
+Drag across empty space to select several clips with a frame, or click with <kbd>Ctrl</kbd> held. <kbd>Ctrl</kbd>+<kbd>G</kbd> groups the selection so it moves as one.
+
+## Magnet and snapping
+
+The two toggles at the right above the tracks change how clips behave:
+
+- **Magnet** (<kbd>P</kbd>): clips on the main track always sit next to each other. Deleting one closes the gap, inserting one makes room.
+- **Snapping** (<kbd>N</kbd>): clips and the playhead catch on to clip edges, the playhead and beats.
+
+## Markers and chapters
+
+<kbd>M</kbd> sets a marker at the playhead. Double-click it to give it a name and a note. The **Markers** tab of the project panel lists them all, and **Copy chapters** puts them on the clipboard as a chapter list for a video description.
+
+## In/Out range
+
+<kbd>I</kbd> and <kbd>O</kbd> mark a range. You can loop it while you fine-tune a cut, and export only that part.
+
+## Speed
+
+Select a clip and open the **Speed** tab on the right: 0.1× to 10×, a speed curve for ramps, reverse, and smooth slow motion with interpolated frames. A freeze frame holds the picture at the playhead.
+
+## Undo
+
+<kbd>Ctrl</kbd>+<kbd>Z</kbd> and <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>Z</kbd>. The **History** tab of the project panel lists every step, and you can click one to go back to it.
