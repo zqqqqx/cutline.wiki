@@ -59,6 +59,10 @@ Tracks from top to bottom are layers from front to back. See [Timeline](Timeline
 
 **Menu** at the top left holds everything about the project as a whole: open and save, import, export, templates, archiving, relinking media, backups, interface size and the settings.
 
+## Find any command
+
+<kbd>Ctrl</kbd>+<kbd>K</kbd> opens the command search. Type a few letters of what you want to do – "split", "export", "layout" – and press <kbd>Enter</kbd>. Every command of the menu and the Quick Actions is in there, with its shortcut next to it.
+
 ## Make it yours
 
 Under **Settings → General** you choose language, theme, accent color and the arrangement of the areas. **Menu → Edit layout** lets you resize and move them freely.

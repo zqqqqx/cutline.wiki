@@ -13,6 +13,14 @@ Select a clip and open **Adjust**:
 
 To give several clips the same look, save it with the **Look** button at the top of the inspector and apply it to others, or copy a clip and use <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>V</kbd> on the others.
 
+## Crop
+
+![Crop sliders and the crop bars in the player](https://raw.githubusercontent.com/zqqqqx/cutline/main/docs/images/crop.jpg)
+
+Select a video or image and open **Basic → Crop**: four sliders cut away the left, right, top and bottom edge. You can also drag the small bars at the middle of each edge right in the player. The part that stays visible does not move or grow, so a crop never shifts your framing. **Reset** brings the full picture back.
+
+A crop travels with **Paste attributes** (Transform). It has no keyframes.
+
 ## Effects
 
 Blur, sharpen, pixelate, film grain, VHS, shake and more. Click an effect to apply it to the selected clip, or drag it onto a clip. Dragged into free space of the timeline, it becomes its own clip on an **effect track** and changes everything below it for as long as it lasts.

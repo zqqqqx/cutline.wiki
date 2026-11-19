@@ -36,6 +36,18 @@ Proxies, previews and project images. **Clear cache** frees the space; everythin
 - **Arrangement:** where media, player and inspector sit. **Timeline across the full width** stretches the timeline below all of them.
 - **Interface:** the size of everything, for small or very large screens.
 
+## Brand Kit
+
+![Brand Kit in the settings](https://raw.githubusercontent.com/zqqqqx/cutline/main/docs/images/settings-brand.jpg)
+
+Keep what makes your videos yours in one place: up to eight **colors**, a **font** each for titles, text and captions, and your **logo**.
+
+- The colors appear as small swatches next to every color picker.
+- The fonts sit at the top of the font list; new plain texts and classic captions start with them.
+- **Insert logo** (in the Elements tab and in the command search) puts the logo into the top right corner for the whole video.
+
+The Brand Kit never changes clips you already have.
+
 ## The other pages
 
 | Page | What is there |

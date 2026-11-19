@@ -18,11 +18,25 @@ The captions appear as clips on a text track. Click one to correct a word; drag 
 | **Speech recognition** | *Automatic* uses Parakeet for the 25 European languages it knows and Whisper for all others. You can force either one. |
 | **Language** | *Automatic* detects it. Set it by hand if a short clip is recognized wrongly. |
 
+### Karaoke captions
+
+The styles **Karaoke** and **Karaoke fill** highlight the word that is being spoken – the second one keeps the words already spoken highlighted. Captions made with Parakeet know the exact time of every word; for other captions the words are spread evenly over the line. Any text clip can switch this on under **Text → Karaoke** in the inspector, where you also choose the highlight color.
+
 You can also import an existing `.srt` file or add captions by hand. On export, captions can be burned into the picture, saved next to the video as an SRT or VTT file, or both.
 
 ## Remove a background
 
 Select a video clip and open **Smart → Remove background**. Cutline cuts out the person without a green screen. You can blur the background, replace it with a color, or put an outline around the person. For a real green screen, use **Chroma key** in the same tab and pick the color with the eyedropper.
+
+## Censor a face, a plate or a name
+
+![A censored area that follows a person](https://raw.githubusercontent.com/zqqqqx/cutline/main/docs/images/censor.jpg)
+
+Select the clip, open **Smart → Censor …** and drag a frame around what must not be seen. Cutline follows it through the clip and covers it – pixelated or blurred, as a rectangle or an ellipse. Add as many areas as you need.
+
+- The strength has a floor: a covered face stays unrecognizable even at the lowest setting.
+- If the subject leaves the picture or tracking loses it, the area stays where it was. Check the result once from start to end.
+- Drag the area in the player to move or resize it; **Track** off keeps it in one place.
 
 ## Clean up sound
 

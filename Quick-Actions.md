@@ -25,5 +25,33 @@ The lightning icon above the tracks opens **Quick Actions**: one click for jobs 
 |---|---|
 | **Zoom punch-in at the playhead** | A short zoom to stress a moment. |
 | **Vertical layout (9:16, facecam on top)** | Rebuilds a wide recording for Shorts, TikTok and Reels: gameplay or screen below, your camera on top. |
-| **Export thumbnail (current frame)** | Saves the picture at the playhead as a PNG. |
+| **Layout** | Split screen and picture-in-picture, see below. |
+| **Thumbnail …** | Opens the thumbnail tool, see below. |
 | **Create recap from markers** | Builds a short version from the parts you marked. |
+
+## Layouts
+
+![Split screen and picture-in-picture](https://raw.githubusercontent.com/zqqqqx/cutline/main/docs/images/layouts.jpg)
+
+Put two to four clips on tracks above each other, move the playhead onto them and choose **Quick Actions → Layout**:
+
+| Clips | Layouts |
+|---|---|
+| 2 | **Side by side**, **Stacked**, **Picture in picture** in any of the four corners |
+| 3 | **One large, two on the right**, **Three columns** |
+| 4 | **Grid 2×2** |
+
+Each clip is scaled and cropped so that it fills its cell without being stretched. The lower track comes first. With clips selected, the layout uses exactly those; without a selection it takes the videos at the playhead. One click is one undo step, and **Reset layout** brings the clips back to full size. Position, size and rotation keyframes of the clips are removed, because the layout applies to the whole clip.
+
+## Thumbnail tool
+
+![The thumbnail tool](https://raw.githubusercontent.com/zqqqqx/cutline/main/docs/images/thumbnail.jpg)
+
+**Quick Actions → Thumbnail …** builds a 1280×720 preview picture without leaving Cutline:
+
+1. **Frame:** the picture at the playhead; the slider picks a better moment.
+2. **Cut out person:** removes the background around the person. Choose what goes behind – the original, a blurred or darkened version, or a color – and add an outline. Needs the cut-out model from **Settings → Models (local AI)**.
+3. **Text:** type a title, pick a template, set the size and choose one of nine positions.
+4. **Save PNG.**
+
+Your project is not changed by any of this.

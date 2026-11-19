@@ -44,6 +44,7 @@ These are the defaults of the **Cutline** preset.
 | <kbd>Ctrl</kbd>+<kbd>S</kbd> | Save |
 | <kbd>Ctrl</kbd>+<kbd>O</kbd> | Open |
 | <kbd>Ctrl</kbd>+<kbd>E</kbd> | Export |
+| <kbd>Ctrl</kbd>+<kbd>K</kbd> | Command search (<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>K</kbd> in the Premiere-like preset) |
 
 In a value field, <kbd>Enter</kbd> applies what you typed and <kbd>Esc</kbd> discards it.
 
@@ -51,4 +52,4 @@ In a value field, <kbd>Enter</kbd> applies what you typed and <kbd>Esc</kbd> dis
 
 ![Keyboard shortcuts in the settings](https://raw.githubusercontent.com/zqqqqx/cutline/main/docs/images/settings-shortcuts.jpg)
 
-**Settings → Keyboard shortcuts.** Click the field next to an action and press the new key. Three presets are included: **Cutline**, **Premiere-like** and **Resolve-like**, for hands that are used to those editors. The arrow at the top right restores the defaults.
+**Settings → Keyboard shortcuts.** Click the field next to an action and press the new key. Every command of the menu and the Quick Actions is listed and can get a key of its own. Three presets are included: **Cutline**, **Premiere-like** and **Resolve-like**, for hands that are used to those editors. The arrow at the top right restores the defaults.

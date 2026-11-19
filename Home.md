@@ -15,10 +15,10 @@
 | | |
 |---|---|
 | **[Timeline](Timeline)** | Cut, move, trim, tracks, markers, speed. |
-| **[Quick Actions](Quick-Actions)** | Remove pauses and filler words, lower music under speech, multicam, vertical layout. |
-| **[Captions and local AI](Captions-and-local-AI)** | Automatic captions, background removal, tracking – all on your computer. |
+| **[Quick Actions](Quick-Actions)** | Remove pauses and filler words, lower music under speech, multicam, split screen, thumbnails. |
+| **[Captions and local AI](Captions-and-local-AI)** | Automatic and karaoke captions, background removal, censoring – all on your computer. |
 | **[Text and library](Text-and-library)** | Titles, stickers, elements, your own fonts and content. |
-| **[Look and motion](Look-and-motion)** | Color, filters, effects, masks, keyframes, transitions. |
+| **[Look and motion](Look-and-motion)** | Crop, color, filters, effects, masks, keyframes, transitions. |
 | **[Audio](Audio)** | Volume, fades, clean-up, voiceover, music and sound effects. |
 | **[Export](Export)** | Presets for every platform, formats and hardware encoding. |
 

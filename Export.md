@@ -41,6 +41,12 @@ Cutline uses the encoder of your graphics card – NVIDIA, Intel or AMD – or t
 
 If hardware encoding is unavailable only because the graphics driver is outdated, Cutline says so once. Updating the driver fixes it.
 
+## Several exports in a row
+
+**Add to queue** next to **Export** lines up another export while one is running – a second format, another name, or another project. Each entry takes a snapshot of the project at that moment, so you can keep editing or switch projects. The exports run one after another. **Menu → Exports** shows what is running and what is waiting; waiting entries can be removed there.
+
+Waiting exports are not kept when you close Cutline.
+
 ## While it runs
 
 The export runs in the background; you can keep working. **Menu → Exports** lists running and finished exports. The export always uses your original files, never the lighter preview copies.
