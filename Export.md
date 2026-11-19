@@ -41,6 +41,30 @@ Cutline uses the encoder of your graphics card – NVIDIA, Intel or AMD – or t
 
 If hardware encoding is unavailable only because the graphics driver is outdated, Cutline says so once. Updating the driver fixes it.
 
+## Split into parts
+
+![Split into parts and file size in the export window](https://raw.githubusercontent.com/zqqqqx/cutline/main/docs/images/export-parts.jpg)
+
+Switch on **Split into parts** to cut one video into several files in a single export – for example parts you upload one by one to TikTok, Shorts or Reels.
+
+| Split by | What happens |
+|---|---|
+| **Count** | The video is divided into that many parts of equal length. |
+| **Length** | Each part gets this length; the last one is shorter. A leftover of less than three seconds is added to the part before it. |
+| **Markers** | A cut at every marker. The marker name becomes part of the file name. |
+
+The parts go into a folder named after the export: `Name – Part 01.mp4`, `Name – Part 02.mp4`, and so on. With an In/Out range set, only that range is split. The export window shows how many parts there will be and how long they are.
+
+The whole set runs as one entry: **Cancel** stops all of it, and if one part fails the others still finish. Exporting again into the same folder asks once and then removes older parts that no longer belong to the set.
+
+## File size
+
+Under **File size**, choose **At most 10 MB** (or 25, 50, 100, or your own number) and the file stays below it – handy for messengers and upload limits. Cutline works out the bitrate from the size and the length and encodes in two passes to hit it.
+
+- If the size is too small for the resolution to look decent, Cutline exports a smaller picture and tells you which one before you start.
+- With **Split into parts**, the size applies to each part.
+- Quality and encoder are fixed while a size is set. Available for H.264, HEVC, AV1 and VP9.
+
 ## Several exports in a row
 
 **Add to queue** next to **Export** lines up another export while one is running – a second format, another name, or another project. Each entry takes a snapshot of the project at that moment, so you can keep editing or switch projects. The exports run one after another. **Menu → Exports** shows what is running and what is waiting; waiting entries can be removed there.

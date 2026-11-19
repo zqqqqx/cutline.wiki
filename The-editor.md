@@ -26,6 +26,7 @@ Every tab has a search field, favorites (the star) and recently used items. Drag
 The player shows all layers together, exactly as they will be exported. Click something in the picture to move, scale or rotate it directly. Below the picture:
 
 - the current time and the length of the project
+- the speaker sets the playback volume: click to mute, hover for the slider, or turn the mouse wheel over it. This only changes how loud Cutline plays, not your project or the export
 - play / pause (<kbd>Space</kbd>)
 - aspect ratio of the project (16:9, 9:16 and others)
 - preview quality – **Full**, or lower if your computer is busy
