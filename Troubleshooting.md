@@ -49,7 +49,14 @@ The installer is not signed with a paid certificate. Choose **More info → Run 
 **The installer stops with "Error 4551: An Application Control policy has blocked this file" (German: "Fehler 4551: Eine Anwendungssteuerungsrichtlinie hat diese Datei blockiert").**
 Windows itself is blocking the installer, because Cutline is not signed yet. There are two possible causes:
 
-- **Smart App Control** on Windows 11 blocks programs without a signature. You can switch it off under **Windows Security → App & browser control → Smart App Control**. Be aware that Windows only lets you switch it back on by resetting the PC.
+- **Smart App Control** on Windows 11 blocks programs without a signature. It is part of Windows Security (Windows Defender). To switch it off:
+  1. Open the Start menu, type **Windows Security** (German: *Windows-Sicherheit*) and open it.
+  2. Go to **App & browser control** (*App- & Browsersteuerung*).
+  3. Open **Smart App Control settings** (*Einstellungen für Smart App Control*).
+  4. Choose **Off** (*Aus*) and confirm.
+  5. Run the Cutline installer again.
+
+  Be aware that Windows only lets you switch Smart App Control back on by resetting the PC. If the entry is missing or already says *Off*, Smart App Control is not the cause.
 - **A work or school computer** with a policy set by its administrator. Only the administrator can allow the installer.
 
 The portable zip does not get around this: the same rule blocks `cutline.exe`. Signed installers are planned for the first stable release.
