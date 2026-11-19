@@ -6,7 +6,7 @@
 
 Everything Cutline needs is included. If you prefer not to install anything, take the portable [`cutline-windows-x64.zip`](https://github.com/zqqqqx/cutline/releases/latest/download/cutline-windows-x64.zip), unpack it and start `cutline.exe`.
 
-> Windows may show a "Windows protected your PC" notice the first time, because the installer is not signed by a paid certificate. Choose **More info → Run anyway**. Each download comes with a `.sha256` file if you want to check it.
+> Windows may show a "Windows protected your PC" notice the first time, because the installer is not signed by a paid certificate. Choose **More info → Run anyway**. Each download comes with a `.sha256` file if you want to check it. If the installer stops with "Error 4551", see [Troubleshooting](Troubleshooting#windows).
 
 ## Linux
 

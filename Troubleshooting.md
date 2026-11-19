@@ -46,6 +46,14 @@ Without a usable graphics card – typical in a virtual machine – shader trans
 **"Windows protected your PC" when starting the installer.**
 The installer is not signed with a paid certificate. Choose **More info → Run anyway**. You can compare the download with its `.sha256` file on the release page.
 
+**The installer stops with "Error 4551: An Application Control policy has blocked this file" (German: "Fehler 4551: Eine Anwendungssteuerungsrichtlinie hat diese Datei blockiert").**
+Windows itself is blocking the installer, because Cutline is not signed yet. There are two possible causes:
+
+- **Smart App Control** on Windows 11 blocks programs without a signature. You can switch it off under **Windows Security → App & browser control → Smart App Control**. Be aware that Windows only lets you switch it back on by resetting the PC.
+- **A work or school computer** with a policy set by its administrator. Only the administrator can allow the installer.
+
+The portable zip does not get around this: the same rule blocks `cutline.exe`. Signed installers are planned for the first stable release.
+
 ## Start over
 
 **Menu → Tour** and **Menu → Repeat introduction** show the first-start help again. The arrow at the top right of the settings window resets settings to their defaults.
