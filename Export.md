@@ -65,6 +65,19 @@ Under **File size**, choose **At most 10 MB** (or 25, 50, 100, or your own numbe
 - With **Split into parts**, the size applies to each part.
 - Quality and encoder are fixed while a size is set. Available for H.264, HEVC, AV1 and VP9.
 
+## Another aspect ratio
+
+![A 16:9 project exported as 9:16](https://raw.githubusercontent.com/zqqqqx/cutline/main/docs/images/export-aspect.jpg)
+
+**Aspect ratio** turns the project into a file of another shape without touching the project itself: 16:9, 9:16, 1:1 or 4:5. A 16:9 video becomes a real 1080×1920 file for TikTok, Shorts or Reels.
+
+- **Fill** crops the sides so the picture covers the whole frame.
+- **Fit** keeps the whole picture and puts a blurred copy of it behind.
+- Titles, captions and overlays stay inside the new frame.
+- Picking a platform template sets its ratio for you. **Project** leaves the shape as it is.
+
+Works together with **Split into parts** and **File size**.
+
 ## Several exports in a row
 
 **Add to queue** next to **Export** lines up another export while one is running – a second format, another name, or another project. Each entry takes a snapshot of the project at that moment, so you can keep editing or switch projects. The exports run one after another. **Menu → Exports** shows what is running and what is waiting; waiting entries can be removed there.
