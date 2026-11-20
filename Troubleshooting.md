@@ -36,7 +36,7 @@ Set **Language** in the Captions tab by hand. Short clips with little speech are
 ## Linux
 
 **Cutline says FFmpeg is too old.**
-Cutline needs FFmpeg 7 or newer (8 for Whisper captions). Debian 13 has it; on Ubuntu 24.04 and older, install a newer FFmpeg and make sure it comes first on your `PATH`.
+Since 0.15 Cutline brings its own FFmpeg in the `ffmpeg` folder next to the program; this message only appears if that folder is missing. Unpack the download again, or install FFmpeg 7 or newer and make sure it comes first on your `PATH`.
 
 **Transitions look simpler than on Windows.**
 Without a usable graphics card – typical in a virtual machine – shader transitions fall back to a simple one.

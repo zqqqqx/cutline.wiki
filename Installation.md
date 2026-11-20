@@ -11,10 +11,9 @@ Everything Cutline needs is included. If you prefer not to install anything, tak
 ## Linux
 
 1. Download [`cutline-linux-x64.zip`](https://github.com/zqqqqx/cutline/releases/latest/download/cutline-linux-x64.zip) and unpack it.
-2. Install FFmpeg 7 or newer with your package manager (FFmpeg 8 if you want Whisper captions).
-3. Run `./cutline`.
+2. Run `./cutline`.
 
-The FFmpeg of Debian 13 works. Ubuntu 24.04 and older ship a version that is too old; Cutline tells you so at startup. Without a usable graphics card, for example in a virtual machine, shader transitions fall back to a simple one.
+FFmpeg comes with Cutline, in the `ffmpeg` folder next to the program. If you remove that folder, Cutline uses the FFmpeg of your system, which must be version 7 or newer. Without a usable graphics card, for example in a virtual machine, shader transitions fall back to a simple one.
 
 ## AI models
 
