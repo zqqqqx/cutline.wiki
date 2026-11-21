@@ -34,7 +34,10 @@ Proxies, previews and project images. **Clear cache** frees the space; everythin
 - **Theme:** dark, dark gray, gray, light, or following the system.
 - **Accent color:** the color of buttons, selection and the playhead.
 - **Arrangement:** where media, player and inspector sit. **Timeline across the full width** stretches the timeline below all of them.
+- **Scrollbar in the timeline:** the slim bar at the bottom of the timeline. On by default.
 - **Interface:** the size of everything, for small or very large screens.
+- **Show projects on startup:** start with the project overview instead of the last project.
+- **Go to projects when closing:** the window’s X saves the project and opens the project overview instead of quitting. A second X quits.
 
 ## Brand Kit
 

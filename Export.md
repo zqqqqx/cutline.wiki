@@ -20,7 +20,7 @@ If the project's aspect ratio does not match the platform, Cutline warns you bef
 | Setting | Notes |
 |---|---|
 | **Format** | MP4 for almost everything. MOV, MKV, WebM and GIF are there too; WAV, MP3, M4A and FLAC export sound only. |
-| **Resolution** | *Project* keeps what you set for the project, up to 4K. |
+| **Resolution** | *Project* keeps what you set for the project, or choose 480p up to 2K (1440p) and 4K (2160p). |
 | **Codec** | H.264 plays everywhere. HEVC and AV1 give smaller files, ProRes is for further editing. |
 | **Quality** | *Recommended* is right for uploads. |
 | **Frame rate** | Normally that of the project. |
@@ -61,7 +61,7 @@ The whole set runs as one entry: **Cancel** stops all of it, and if one part fai
 
 Under **File size**, choose **At most 10 MB** (or 25, 50, 100, or your own number) and the file stays below it – handy for messengers and upload limits. Cutline works out the bitrate from the size and the length and encodes in two passes to hit it.
 
-- If the size is too small for the resolution to look decent, Cutline exports a smaller picture and tells you which one before you start.
+- If the size is too small for the resolution to look decent, Cutline exports a smaller picture – a 4K project steps down to 1440p, then 1080p and further – and tells you which one before you start.
 - With **Split into parts**, the size applies to each part.
 - Quality and encoder are fixed while a size is set. Available for H.264, HEVC, AV1 and VP9.
 

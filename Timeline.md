@@ -18,7 +18,8 @@ A track holds clips of one kind: video, text, effects or audio. Tracks further u
 | <kbd>←</kbd> / <kbd>→</kbd> | One frame back / forward |
 | <kbd>Home</kbd> / <kbd>End</kbd> | Jump to the start / end |
 | <kbd>J</kbd> / <kbd>K</kbd> / <kbd>L</kbd> | Play backward / stop / forward; press again to go faster |
-| <kbd>Ctrl</kbd> + mouse wheel | Zoom the timeline |
+| <kbd>Ctrl</kbd> + mouse wheel | Zoom the timeline. The playhead stays where it is, so put it on the spot you want to look at. |
+| Bar at the bottom of the timeline | Move the view left and right |
 
 ## Cutting
 

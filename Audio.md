@@ -2,7 +2,7 @@
 
 Select a clip and open its **Audio** tab: **Volume**, **Fade in** and **Fade out**. For changes over time, set volume keyframes with the diamond next to the value. **Extract audio** puts the sound of a video on its own track, so you can cut picture and sound separately.
 
-Files with several audio tracks – for example a screen recording with game sound and microphone apart – let you choose which track a clip plays.
+Files with several audio tracks – for example a screen recording with game sound and microphone apart – let you choose which track a clip plays. **Extract audio** puts the chosen track on its own audio clip, at the same volume; the video clip then no longer plays that track, while its other tracks stay as they are. Choose the next track and extract again to get each one as its own clip.
 
 ## Clean up a voice
 
