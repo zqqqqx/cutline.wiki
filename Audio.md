@@ -15,6 +15,10 @@ Files with several audio tracks – for example a screen recording with game sou
 | **Enhance voice** | A fuller, clearer voice |
 | **Compressor** | Evens out loud and quiet parts |
 
+Hum, rumble, clicks and voice enhancement each show a **Strength** slider while they are on, and so do the audio and voice filters.
+
+**Reverb** adds room sound; once it is on, **Room size** goes from a small room to a large hall. The reverb ends where the clip ends – add a fade-out for a soft ending.
+
 Bass and treble, 13 voice changers and loudness normalization to −14 LUFS – the level streaming platforms expect – are in the same tab.
 
 ## Music and sound effects

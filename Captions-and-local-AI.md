@@ -26,7 +26,9 @@ You can also import an existing `.srt` file or add captions by hand. On export, 
 
 ## Remove a background
 
-Select a video clip and open **Smart → Remove background**. Cutline cuts out the person without a green screen. You can blur the background, replace it with a color, or put an outline around the person. For a real green screen, use **Chroma key** in the same tab and pick the color with the eyedropper.
+Select a clip and open **Smart → Cutout**. Choose **Person** and Cutline cuts out the person without a green screen (video clips). For a real green screen choose **Color** and pick the color with the eyedropper – this works on images too.
+
+Both ways share the rows below: **Background** (transparent, blurred, a color, or an outline – the outline also without the background), **Soft edge**, **Shift edge** to grow or shrink the visible area, and **Invert**.
 
 ## Censor a face, a plate or a name
 
