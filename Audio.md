@@ -19,6 +19,8 @@ Hum, rumble, clicks and voice enhancement each show a **Strength** slider while 
 
 **Reverb** adds room sound; once it is on, **Room size** goes from a small room to a large hall. The reverb ends where the clip ends – add a fade-out for a soft ending.
 
+You can adjust all of this while the video plays: the sound keeps running and the change fades in a moment later.
+
 Bass and treble, 13 voice changers and loudness normalization to −14 LUFS – the level streaming platforms expect – are in the same tab.
 
 ## Music and sound effects
