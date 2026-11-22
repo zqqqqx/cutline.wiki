@@ -21,6 +21,8 @@ A track holds clips of one kind: video, text, effects or audio. Tracks further u
 | <kbd>Ctrl</kbd> + mouse wheel | Zoom the timeline. The playhead stays where it is, so put it on the spot you want to look at. |
 | Bar at the bottom of the timeline | Move the view left and right |
 
+Dragging the playhead or holding the arrow keys shows the frames in between; Cutline keeps about a second of frames around the playhead ready. This works best with preview copies (proxies) switched on.
+
 ## Cutting
 
 | Do this | To |
