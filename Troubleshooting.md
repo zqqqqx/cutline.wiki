@@ -4,7 +4,9 @@ If something does not work, open an [issue](https://github.com/zqqqqx/cutline/is
 
 **Settings → About Cutline → Export log**
 
-The file covers the last 24 hours. It contains your Cutline version, system, graphics card and what Cutline did – but no project names, no file paths and no keys. After a crash, Cutline offers the same export at the next start.
+The file covers the last 24 hours. It contains your Cutline version, system, graphics card and what Cutline did – but no project names, no file paths and no keys. After a crash, Cutline offers the same export at the next start – and **Send to developer**, which sends the report directly.
+
+**Error reports** are optional and off by default: **Settings → About Cutline → Send error reports**. A report holds the version, system, the error and the end of the log; file names, paths, project names and user names are removed. A DNS filter that blocks Sentry also blocks these reports.
 
 ## Playback
 

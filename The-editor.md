@@ -44,7 +44,7 @@ With nothing selected, the inspector shows the project: name, format, resolution
 | **Audio** | Volume, fades, noise clean-up, voice enhancement |
 | **Effects** | Filters, effects and LUT on this clip |
 | **Adjust** | Light and color |
-| **Smart** | Cutout (person or green screen), stabilization, auto reframe, scene split |
+| **Smart** | Cutout (person, object or green screen), stabilization, auto reframe, scene split |
 | **Animation** | In, out and combo animations |
 | **Speed** | Speed, speed curve, reverse, exact timing |
 

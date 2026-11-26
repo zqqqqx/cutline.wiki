@@ -27,6 +27,8 @@ Captions and background removal use models that run on your computer. They are n
 | Parakeet TDT 0.6B v3 | Captions in 25 European languages with word timing |
 | Whisper Base | Captions in 99 languages, used when Parakeet does not cover the language |
 | RobustVideoMatting | Cut out people without a green screen |
+| SAM 2.1 Tiny | Cut out any object by clicking on it |
+| Graphics card acceleration (Windows) | Faster object tracking on the graphics card (DirectML) |
 
 ## Updates
 

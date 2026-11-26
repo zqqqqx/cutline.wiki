@@ -28,6 +28,8 @@ You can also import an existing `.srt` file or add captions by hand. On export, 
 
 Select a clip and open **Smart → Cutout**. Choose **Person** and Cutline cuts out the person without a green screen (video clips). For a real green screen choose **Color** and pick the color with the eyedropper – this works on images too.
 
+Choose **Object** to cut out anything else: click the object in the player – every further click adds a part, **Alt+click** or a right-click removes one, and dragging draws a frame around it. Press **Esc** and Cutline follows the object through the clip in the background; the inspector shows the progress, and playback pauses the tracking. This needs the model *SAM 2.1 Tiny*. On Windows, the optional *Graphics card acceleration* (same place) makes tracking many times faster; without it the processor needs a few seconds per frame.
+
 Both ways share the rows below: **Background** (transparent, blurred, a color, or an outline – the outline also without the background), **Soft edge**, **Shift edge** to grow or shrink the visible area, and **Invert**.
 
 ## Censor a face, a plate or a name
