@@ -23,6 +23,7 @@ If the project's aspect ratio does not match the platform, Cutline warns you bef
 | **Resolution** | *Project* keeps what you set for the project, or choose 480p up to 2K (1440p) and 4K (2160p). |
 | **Codec** | H.264 plays everywhere. HEVC and AV1 give smaller files, ProRes is for further editing. |
 | **Quality** | *Recommended* is right for uploads. |
+| **Color** | Every video export is marked Rec. 709 SDR (limited range) from the first to the last frame. Files exported before 0.18.1 could change their color tags in the middle; export them again if a platform rejects them. |
 | **Frame rate** | Normally that of the project. |
 | **Encoder** | *Software (best quality)* is preselected. A hardware encoder is much faster and slightly larger at the same quality. |
 | **Loudness** | Brings the sound to the level streaming platforms expect. |

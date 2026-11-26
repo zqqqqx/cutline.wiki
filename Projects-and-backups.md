@@ -20,7 +20,7 @@ If you moved or renamed a file, its clips are kept and shown as missing. **Menu 
 
 ## Archive a project
 
-**Menu → Archive project** copies the project together with every file it uses into one folder. Use it to move a project to another computer or to store a finished video with everything it needs.
+**Menu → Archive project** copies the project together with every file it uses into one folder – media, fonts, cut-out masks and LUT files. Use it to move a project to another computer or to store a finished video with everything it needs.
 
 ## Import from another editor
 
