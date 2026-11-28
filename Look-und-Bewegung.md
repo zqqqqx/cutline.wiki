@@ -35,6 +35,8 @@ In **Basis**: Eine lineare, Spiegel-, Kreis- oder Rechteck-Maske begrenzt, was v
 
 Die kleine Raute neben einem Wert setzt einen Keyframe am Playhead. Setze einen, verschiebe den Playhead, ändere den Wert – Cutline bewegt sich sanft zwischen beiden. Das geht für Position, Größe, Drehung, Deckkraft und Lautstärke. **Keyframe alle** setzt auf einmal einen für die ganze Transformation.
 
+Am ausgewählten Clip in der Zeitleiste erscheint jeder Keyframe als Raute. Klicke eine Raute an, um diesen Keyframe auszuwählen; der Playhead springt darauf, die Werte rechts sind dann seine Werte. <kbd>Entf</kbd> oder <kbd>Rücktaste</kbd> löscht ihn, Ziehen verschiebt ihn auf eine andere Zeit.
+
 ## Animationen
 
 Der Reiter **Animation** hat fertige Bewegungen für den Anfang eines Clips (**Rein**), sein Ende (**Raus**) oder beides (**Kombi**): Blenden, Gleiten, Zoomen, Aufploppen.

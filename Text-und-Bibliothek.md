@@ -11,6 +11,7 @@
 - **Schriften** listet die mitgelieferten Schriften auf. **Schrift importieren** fügt deine eigene `.ttf`- oder `.otf`-Datei hinzu.
 - Das **Schriftmenü** eines Textes hat ein Suchfeld: Tippe zum Filtern, wähle mit den Pfeiltasten und der Eingabetaste. Zuletzt benutzte Schriften stehen oben.
 - **Schatten:** Schalte ihn ein und stelle Farbe, Deckkraft, Abstand und Winkel ein. **Weichheit** macht ihn unscharf. Die Vorschau zeigt ihn genau so wie der Export.
+- **Einzelne Wörter einfärben:** Markiere im Textfeld ein Wort oder einen beliebigen Teil des Textes und wähle eine **Farbe** – nur der markierte Teil ändert sich. Ist nichts markiert, gilt die Farbe für den übrigen Text. Der Radierer neben der Farbe (**Wortfarben entfernen**) nimmt die Wortfarben wieder weg.
 
 Im Player kannst du den Text dorthin ziehen, wo du ihn haben willst, und an den Ecken skalieren.
 

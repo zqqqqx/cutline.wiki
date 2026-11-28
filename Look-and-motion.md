@@ -35,6 +35,8 @@ In **Basic**: a linear, mirror, circle or rectangle mask limits what is visible 
 
 The small diamond next to a value sets a keyframe at the playhead. Set one, move the playhead, change the value – Cutline moves smoothly between the two. This works for position, size, rotation, opacity and volume. **Keyframe all** sets one for the whole transform at once.
 
+On the selected clip in the timeline, each keyframe shows as a diamond. Click a diamond to select that keyframe; the playhead jumps onto it, so the values on the right are its values. <kbd>Del</kbd> or <kbd>Backspace</kbd> removes it, dragging moves it to another time.
+
 ## Animations
 
 The **Animation** tab has finished movements for a clip's start (**In**), its end (**Out**) or both (**Combo**): fades, slides, zooms, pops.

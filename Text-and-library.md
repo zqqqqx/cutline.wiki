@@ -11,6 +11,7 @@ Open the **Text** tab and drag a template onto the timeline – or **Default tex
 - **Fonts** lists the included fonts. **Import font** adds your own `.ttf` or `.otf` file.
 - The **font menu** of a text has a search field: type to filter, use the arrow keys and Enter to choose. Fonts you used recently are at the top.
 - **Shadow:** switch it on and set its color, opacity, distance and angle. **Softness** blurs it. The preview shows it exactly as the export does.
+- **Color single words:** mark a word or any part of the text in the text field and pick a **Color** – only the marked part changes. With nothing marked, the color applies to the rest of the text. The eraser next to the color (**Remove word colors**) takes the word colors away.
 
 In the player you can drag the text where you want it and scale it by its corners.
 
