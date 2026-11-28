@@ -1,3 +1,5 @@
+**English** · [Deutsch](Zeitleiste)
+
 ![The timeline](https://raw.githubusercontent.com/zqqqqx/cutline/main/docs/images/timeline.jpg)
 
 ## Tracks
@@ -14,7 +16,7 @@ A track holds clips of one kind: video, text, effects or audio. Tracks further u
 | Do this | To |
 |---|---|
 | Click in the ruler | Place the playhead (stops playback) |
-| <kbd>Space</kbd> | Play / pause |
+| <kbd>Space</kbd> | Play / pause; hold while playing for 2× |
 | <kbd>←</kbd> / <kbd>→</kbd> | One frame back / forward |
 | <kbd>Home</kbd> / <kbd>End</kbd> | Jump to the start / end |
 | <kbd>J</kbd> / <kbd>K</kbd> / <kbd>L</kbd> | Play backward / stop / forward; press again to go faster |
@@ -55,7 +57,7 @@ The two toggles at the right above the tracks change how clips behave:
 
 ## Speed
 
-Select a clip and open the **Speed** tab on the right: 0.1× to 10×, a speed curve for ramps, reverse, and smooth slow motion with interpolated frames. A freeze frame holds the picture at the playhead.
+Select a clip and open the **Speed** tab on the right: 0.1× to 10×, a speed curve for ramps, reverse, and smooth slow motion with interpolated frames. A freeze frame holds the picture at the playhead. To only watch faster or slower without changing the clip, use the playback speed in the [player](The-editor).
 
 ## Undo
 

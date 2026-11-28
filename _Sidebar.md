@@ -1,4 +1,6 @@
-**[Cutline guide](Home)**
+**[Cutline guide](Home)** · **[Anleitung](Startseite)**
+
+### English
 
 **Start here**
 - [Installation](Installation)
@@ -20,6 +22,30 @@
 - [Plugins](Plugins)
 - [Keyboard shortcuts](Keyboard-shortcuts)
 - [Troubleshooting](Troubleshooting)
-- [Automation (MCP)](Automation-MCP)
+- [Automation MCP](Automation-MCP)
+
+### Deutsch
+
+**Los geht's**
+- [Installieren](Installieren)
+- [Dein erstes Video](Dein-erstes-Video)
+- [Der Editor](Der-Editor)
+
+**Anleitungen**
+- [Zeitleiste](Zeitleiste)
+- [Schnellaktionen](Schnellaktionen)
+- [Untertitel und lokale KI](Untertitel-und-lokale-KI)
+- [Text und Bibliothek](Text-und-Bibliothek)
+- [Look und Bewegung](Look-und-Bewegung)
+- [Ton](Ton)
+- [Exportieren](Exportieren)
+
+**Nachschlagen**
+- [Projekte und Sicherungen](Projekte-und-Sicherungen)
+- [Einstellungen und Leistung](Einstellungen-und-Leistung)
+- [Plugins nutzen](Plugins-nutzen)
+- [Tastenkürzel](Tastenkürzel)
+- [Fehlerbehebung](Fehlerbehebung)
+- [Automatisierung MCP](Automatisierung-MCP)
 
 [Download](https://github.com/zqqqqx/cutline/releases/latest)

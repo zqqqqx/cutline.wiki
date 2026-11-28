@@ -1,3 +1,5 @@
+**English** · [Deutsch](Untertitel-und-lokale-KI)
+
 Everything on this page runs on your computer. Nothing is uploaded, and Cutline contains no generative AI: it does not invent pictures, voices or text.
 
 The models are a separate download – see [Installation](Installation#ai-models).
@@ -30,7 +32,7 @@ Select a clip and open **Smart → Cutout**. Choose **Person** and Cutline cuts 
 
 Choose **Object** to cut out anything else: click the object in the player – every further click adds a part, **Alt+click** or a right-click removes one, and dragging draws a frame around it. Press **Esc** and Cutline follows the object through the clip in the background; the inspector shows the progress, and playback pauses the tracking. This needs the model *SAM 2.1 Tiny*. On Windows, the optional *Graphics card acceleration* (same place) makes tracking many times faster; without it the processor needs a few seconds per frame.
 
-Both ways share the rows below: **Background** (transparent, blurred, a color, or an outline – the outline also without the background), **Soft edge**, **Shift edge** to grow or shrink the visible area, and **Invert**.
+Both ways share the rows below: **Background** (transparent, blurred, a color, or an outline – the outline also without the background), **Feather**, **Shift edge** to grow or shrink the visible area, and **Invert**.
 
 ## Censor a face, a plate or a name
 

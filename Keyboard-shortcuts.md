@@ -1,10 +1,12 @@
+**English** · [Deutsch](Tastenkürzel)
+
 These are the defaults of the **Cutline** preset.
 
 ## Playback
 
 | Key | Action |
 |---|---|
-| <kbd>Space</kbd> | Play / pause |
+| <kbd>Space</kbd> | Play / pause; hold while playing for 2× |
 | <kbd>J</kbd> / <kbd>K</kbd> / <kbd>L</kbd> | Play backward / stop / play forward (press again: faster) |
 | <kbd>←</kbd> / <kbd>→</kbd> | One frame back / forward |
 | <kbd>Home</kbd> / <kbd>End</kbd> | Start / end of the project |

@@ -1,3 +1,5 @@
+**English** · [Deutsch](Projekte-und-Sicherungen)
+
 ![The project overview](https://raw.githubusercontent.com/zqqqqx/cutline/main/docs/images/projects.jpg)
 
 ## The project overview
@@ -5,6 +7,8 @@
 The house icon at the top left takes you to your projects: search, open, duplicate, rename, or move one to the trash. **Project folder** opens the folder on disk; you can choose another one under **Settings → Projects**.
 
 A project is a single `.cutline` file. It stores your edit, not your footage – the video files stay where they are. The file is plain JSON, so nothing locks you in.
+
+A project from an older version is converted the first time you open it. Cutline keeps the file as it was next to it, with the old format number at the end of the name (for example `name.cutline.v6`). Older versions of Cutline cannot open a project saved by a newer one.
 
 ## Saving
 

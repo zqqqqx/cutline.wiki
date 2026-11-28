@@ -1,3 +1,5 @@
+**English** · [Deutsch](Einstellungen-und-Leistung)
+
 The gear icon at the top right, or **Menu → Settings**.
 
 ## Performance

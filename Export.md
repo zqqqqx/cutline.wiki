@@ -1,3 +1,5 @@
+**English** · [Deutsch](Exportieren)
+
 ![The export window](https://raw.githubusercontent.com/zqqqqx/cutline/main/docs/images/export.jpg)
 
 **Export** at the top right, or <kbd>Ctrl</kbd>+<kbd>E</kbd>.

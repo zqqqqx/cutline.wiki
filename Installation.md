@@ -1,3 +1,5 @@
+**English** · [Deutsch](Installieren)
+
 ## Windows
 
 1. Download [`cutline-windows-x64-setup.exe`](https://github.com/zqqqqx/cutline/releases/latest/download/cutline-windows-x64-setup.exe).

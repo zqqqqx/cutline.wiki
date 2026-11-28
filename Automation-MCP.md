@@ -1,3 +1,5 @@
+**English** · [Deutsch](Automatisierung-MCP)
+
 Cutline can be controlled by other programs through the Model Context Protocol (MCP) – for example by an assistant that reads your timeline and makes edits you ask for. This is optional and **off** by default.
 
 ## With the app running

@@ -1,3 +1,5 @@
+**English** · [Deutsch](Text-und-Bibliothek)
+
 ![Text templates, elements, effects and transitions](https://raw.githubusercontent.com/zqqqqx/cutline/main/docs/images/library.jpg)
 
 ## Text

@@ -1,3 +1,5 @@
+**English** · [Deutsch](Plugins-nutzen)
+
 ![Plugins and accounts](https://raw.githubusercontent.com/zqqqqx/cutline/main/docs/images/settings-plugins.jpg)
 
 Plugins connect Cutline to services outside your computer or add tools for a special kind of video. They ship with Cutline but stay **off** until you switch them on under **Settings → Plugins and accounts**. Keys and sign-ins are stored on your computer only.

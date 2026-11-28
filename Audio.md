@@ -1,3 +1,5 @@
+**English** · [Deutsch](Ton)
+
 ## Volume and fades
 
 Select a clip and open its **Audio** tab: **Volume**, **Fade in** and **Fade out**. For changes over time, set volume keyframes with the diamond next to the value. **Extract audio** puts the sound of a video on its own track, so you can cut picture and sound separately.
@@ -17,7 +19,7 @@ Files with several audio tracks – for example a screen recording with game sou
 
 Hum, rumble, clicks and voice enhancement each show a **Strength** slider while they are on, and so do the audio and voice filters.
 
-**Reverb** adds room sound; once it is on, **Room size** goes from a small room to a large hall. The reverb rings out for a moment after the clip ends, over whatever follows; a fade-out on the clip fades it too.
+**Reverb** adds room sound: a dense, soft tail without single echoes. Pick a **Preset** – Room, Voice, Plate, Hall or Cathedral – and adjust it: the amount, **Room size** from a small room to a large hall, **Reverb tone** from dark to bright, and **Pre-delay**, the short gap before the reverb starts. The reverb rings out for a moment after the clip ends, over whatever follows; a fade-out on the clip fades it too.
 
 You can adjust all of this while the video plays: the sound keeps running and the change fades in a moment later.
 

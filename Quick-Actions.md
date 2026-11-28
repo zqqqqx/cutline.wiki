@@ -1,3 +1,5 @@
+**English** · [Deutsch](Schnellaktionen)
+
 ![The Quick Actions menu](https://raw.githubusercontent.com/zqqqqx/cutline/main/docs/images/tools.jpg)
 
 The lightning icon above the tracks opens **Quick Actions**: one click for jobs that otherwise take an evening. Each action is one undo step, so you can try it and take it back with <kbd>Ctrl</kbd>+<kbd>Z</kbd>. An entry is gray when the current selection does not fit – for example, the sound actions need a clip with sound.

@@ -1,3 +1,5 @@
+**English** · [Deutsch](Der-Editor)
+
 ![The Cutline editor](https://raw.githubusercontent.com/zqqqqx/cutline/main/docs/images/editor.jpg)
 
 The window has four areas. A guided tour points each one out; start it any time with **Menu → Tour**.
@@ -27,7 +29,8 @@ The player shows all layers together, exactly as they will be exported. Click so
 
 - the current time and the length of the project
 - the speaker sets the playback volume: click to mute, hover for the slider, or turn the mouse wheel over it. This only changes how loud Cutline plays, not your project or the export
-- play / pause (<kbd>Space</kbd>)
+- play / pause (<kbd>Space</kbd>); hold <kbd>Space</kbd> while it plays for double speed until you let go
+- playback speed, 0.25× to 2×, with sound at its normal pitch. Like the volume, this only changes the preview, not your project or the export
 - aspect ratio of the project (16:9, 9:16 and others)
 - preview quality – **Full**, or lower if your computer is busy
 - zoom of the picture, a preview in its own window for a second screen, and the large player (<kbd>F</kbd>)
