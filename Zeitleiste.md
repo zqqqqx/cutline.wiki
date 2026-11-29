@@ -40,6 +40,8 @@ Wenn du den Abspielkopf ziehst oder die Pfeiltasten gedrückt hältst, siehst du
 
 Ziehe über leeren Raum, um mehrere Clips mit einem Rahmen auszuwählen, oder klicke mit gehaltener <kbd>Strg</kbd>-Taste. <kbd>Strg</kbd>+<kbd>G</kbd> gruppiert die Auswahl, sodass sie sich als Ganzes bewegt.
 
+Um das Material eines Clips auszutauschen, halte <kbd>Alt</kbd> und lege eine Datei auf ihm ab, oder klicke den Clip mit rechts an und wähle **Clip ersetzen …**. Der Clip behält Platz, Effekte, Look, Keyframes, Blenden und Übergang. Eine kürzere Datei kürzt den Clip; bei einer längeren behält er seine Länge. Freistell-Masken und anderes, das aus dem alten Material entstanden ist, werden entfernt.
+
 ## Magnet und Einrasten
 
 Die zwei Schalter rechts über den Spuren ändern, wie sich Clips verhalten:

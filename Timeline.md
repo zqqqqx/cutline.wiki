@@ -40,6 +40,8 @@ Dragging the playhead or holding the arrow keys shows the frames in between; Cut
 
 Drag across empty space to select several clips with a frame, or click with <kbd>Ctrl</kbd> held. <kbd>Ctrl</kbd>+<kbd>G</kbd> groups the selection so it moves as one.
 
+To swap the footage of a clip, hold <kbd>Alt</kbd> and drop a file on it, or right-click the clip and choose **Replace clip …**. The clip keeps its place, effects, look, keyframes, fades and transition. A shorter file shortens the clip; a longer one keeps the clip's length. Cut-out masks and other things made from the old footage are removed.
+
 ## Magnet and snapping
 
 The two toggles at the right above the tracks change how clips behave:
