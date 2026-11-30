@@ -8,7 +8,7 @@
 
 | | |
 |---|---|
-| **[Installation](Installation)** | Get Cutline for Windows or Linux and download the AI models you need. |
+| **[Installation](Installation)** | Get Cutline for Windows, Linux or macOS and download the AI models you need. |
 | **[Your first video](Your-first-video)** | From empty project to exported file in ten minutes. |
 | **[The editor](The-editor)** | What each part of the window is for. |
 

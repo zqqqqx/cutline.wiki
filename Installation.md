@@ -17,6 +17,16 @@ Everything Cutline needs is included. If you prefer not to install anything, tak
 
 FFmpeg comes with Cutline, in the `ffmpeg` folder next to the program. If you remove that folder, Cutline uses the FFmpeg of your system, which must be version 7 or newer. Without a usable graphics card, for example in a virtual machine, shader transitions fall back to a simple one.
 
+## macOS (preview)
+
+For Macs with Apple Silicon (M1 or newer), macOS 11 or newer. This version is a preview: it is built and tested automatically, but has not been tried by hand on a real Mac yet. Please [report](https://github.com/zqqqqx/cutline/issues/new/choose) what does not work.
+
+1. Download [`Cutline-macos-arm64-app.zip`](https://github.com/zqqqqx/cutline/releases/latest/download/Cutline-macos-arm64-app.zip) and unpack it.
+2. Move **Cutline** to your Applications folder and open it.
+3. macOS blocks the first start, because the app is not signed with a paid Apple certificate. Open **System Settings → Privacy & Security**, scroll down and choose **Open Anyway**. This is needed once.
+
+FFmpeg comes with Cutline, inside the app. The first time you record a voiceover, macOS asks whether Cutline may use the microphone.
+
 ## AI models
 
 Captions and background removal use models that run on your computer. They are not part of the download, so the installer stays small. Get the ones you need under **Settings → Models (local AI)**:

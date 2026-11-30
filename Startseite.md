@@ -8,7 +8,7 @@
 
 | | |
 |---|---|
-| **[Installieren](Installieren)** | Hol dir Cutline für Windows oder Linux und lade die KI-Modelle herunter, die du brauchst. |
+| **[Installieren](Installieren)** | Hol dir Cutline für Windows, Linux oder macOS und lade die KI-Modelle herunter, die du brauchst. |
 | **[Dein erstes Video](Dein-erstes-Video)** | Vom leeren Projekt zur exportierten Datei in zehn Minuten. |
 | **[Der Editor](Der-Editor)** | Wofür jeder Teil des Fensters da ist. |
 

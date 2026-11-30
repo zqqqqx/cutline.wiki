@@ -17,6 +17,16 @@ Alles, was Cutline braucht, ist dabei. Wenn du lieber nichts installieren möcht
 
 FFmpeg gehört zu Cutline und liegt im Ordner `ffmpeg` neben dem Programm. Wenn du diesen Ordner entfernst, nutzt Cutline das FFmpeg deines Systems, das mindestens Version 7 haben muss. Ohne brauchbare Grafikkarte, zum Beispiel in einer virtuellen Maschine, fallen Shader-Übergänge auf einen einfachen Übergang zurück.
 
+## macOS (Vorschau)
+
+Für Macs mit Apple Silicon (M1 oder neuer), ab macOS 11. Diese Fassung ist eine Vorschau: Sie wird automatisch gebaut und getestet, wurde aber noch nicht von Hand auf einem echten Mac ausprobiert. Bitte [melde](https://github.com/zqqqqx/cutline/issues/new/choose), was nicht funktioniert.
+
+1. Lade [`Cutline-macos-arm64-app.zip`](https://github.com/zqqqqx/cutline/releases/latest/download/Cutline-macos-arm64-app.zip) herunter und entpacke sie.
+2. Verschiebe **Cutline** in den Ordner „Programme“ und öffne es.
+3. macOS blockiert den ersten Start, weil die App nicht mit einem kostenpflichtigen Apple-Zertifikat signiert ist. Öffne **Systemeinstellungen → Datenschutz & Sicherheit**, scrolle nach unten und wähle **Dennoch öffnen**. Das ist einmal nötig.
+
+FFmpeg gehört zu Cutline und liegt in der App. Wenn du zum ersten Mal einen Sprecherkommentar aufnimmst, fragt macOS, ob Cutline das Mikrofon benutzen darf.
+
 ## KI-Modelle
 
 Untertitel und Hintergrund entfernen nutzen Modelle, die auf deinem Computer laufen. Sie sind nicht Teil des Downloads, damit der Installer klein bleibt. Die, die du brauchst, holst du dir unter **Einstellungen → Modelle (lokale KI)**:
