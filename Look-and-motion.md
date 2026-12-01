@@ -29,7 +29,7 @@ Blur, sharpen, pixelate, film grain, VHS, shake and more. Click an effect to app
 
 ## Masks and blending
 
-In **Basic**: a linear, mirror, circle or rectangle mask limits what is visible of a clip, and **Opacity** blends it with the layers below. **Flip** mirrors the picture.
+In **Basic**: a linear, mirror, circle or rectangle mask limits what is visible of a clip, and **Opacity** blends it with the layers below. **Blend mode** decides how the clip mixes with them: Multiply and Darken darken, Screen, Add and Lighten brighten – useful for light leaks, dust overlays and textures. **Flip** mirrors the picture.
 
 ## Keyframes
 

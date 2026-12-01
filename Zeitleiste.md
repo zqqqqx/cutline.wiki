@@ -9,7 +9,7 @@ Eine Spur enthält Clips einer Art: Video, Text, Effekte oder Audio. Spuren weit
 - Das **+** über den Spurnamen fügt eine Spur hinzu.
 - Wenn du einen Clip auf eine Spur der falschen Art ablegst, entsteht dort gleich eine passende Spur.
 - Ziehe eine Spur am Namen, um sie umzusortieren. Doppelklicke auf den Namen, um sie umzubenennen.
-- Die Symbole neben dem Namen sperren eine Spur, blenden sie aus, schalten sie stumm oder spielen sie solo.
+- Die Symbole neben dem Namen sperren eine Spur, blenden sie aus, schalten sie stumm oder spielen sie solo. Fahre über den Lautsprecher für die **Spurlautstärke**: Sie macht alle Clips der Spur lauter oder leiser, zusätzlich zur Lautstärke jedes Clips. Ein Doppelklick auf den Regler setzt sie auf 0 dB zurück.
 
 ## Sich bewegen
 

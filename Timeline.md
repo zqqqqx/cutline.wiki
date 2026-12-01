@@ -9,7 +9,7 @@ A track holds clips of one kind: video, text, effects or audio. Tracks further u
 - The **+** above the track names adds a track.
 - Dropping a clip onto a track of the wrong kind creates a matching track right there.
 - Drag a track by its name to reorder it. Double-click the name to rename it.
-- The icons next to the name lock a track, hide it, mute it or play it solo.
+- The icons next to the name lock a track, hide it, mute it or play it solo. Hover over the speaker for the **Track volume**: it makes every clip on the track louder or quieter, on top of each clip's own volume. Double-click the slider to go back to 0 dB.
 
 ## Moving around
 
