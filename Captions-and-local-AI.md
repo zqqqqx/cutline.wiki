@@ -26,6 +26,8 @@ The styles **Karaoke** and **Karaoke fill** highlight the word that is being spo
 
 You can also import an existing `.srt` file or add captions by hand. On export, captions can be burned into the picture, saved next to the video as an SRT or VTT file, or both.
 
+**Translate captions …** makes a second caption track in the other language, German to English or English to German. It runs on your computer; the first time, Cutline offers the language model (about 215 MB) under **Settings → Models (local AI)**. The original captions stay as they are. Read the result once: a short line can come out wrong.
+
 ## Remove a background
 
 Select a clip and open **Smart → Cutout**. Choose **Person** and Cutline cuts out the person without a green screen (video clips). For a real green screen choose **Color** and pick the color with the eyedropper – this works on images too.

@@ -72,7 +72,7 @@ Under **File size**, choose **At most 10 MB** (or 25, 50, 100, or your own numbe
 
 ![A 16:9 project exported as 9:16](https://raw.githubusercontent.com/zqqqqx/cutline/main/docs/images/export-aspect.jpg)
 
-**Aspect ratio** turns the project into a file of another shape without touching the project itself: 16:9, 9:16, 1:1 or 4:5. A 16:9 video becomes a real 1080×1920 file for TikTok, Shorts or Reels.
+**Aspect ratio** turns the project into a file of another shape without touching the project itself: 16:9, 9:16, 1:1 or 4:5. A 16:9 video becomes a real 1080×1920 file for TikTok, Shorts or Reels. You can switch on several shapes at once: one click on Export then makes one file per shape, for example the project as it is plus `Name 9x16.mp4`.
 
 - **Fill** crops the sides so the picture covers the whole frame.
 - **Auto reframe** fills the frame like Fill, but moves the crop along with the action in the picture. Cutline analyses the clips first; this takes a moment. Clips you already animated yourself stay as they are.

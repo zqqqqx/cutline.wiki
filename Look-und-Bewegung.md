@@ -4,7 +4,7 @@
 
 ## Farbe
 
-Wähle einen Clip und öffne **Anpassen**:
+Wähle einen Clip und öffne **Anpassen**: **Auto** ganz oben misst den Clip und stellt Helligkeit, Kontrast, Temperatur und Tönung für dich ein; danach kannst du sie nach Belieben ändern.
 
 - **Licht:** Helligkeit, Kontrast, Lichter, Schatten, Verblassen
 - **Farbe:** Sättigung, Temperatur, Tönung, Farbton
@@ -29,7 +29,7 @@ Unschärfe, Schärfen, Filmkorn, VHS, Wackeln und mehr. Klicke einen Effekt an, 
 
 ## Masken und Überblenden
 
-In **Basis**: Eine lineare, Spiegel-, Kreis- oder Rechteck-Maske begrenzt, was von einem Clip sichtbar ist, und **Deckkraft** blendet ihn mit den Ebenen darunter. Der **Mischmodus** legt fest, wie sich der Clip mit ihnen mischt: Multiplizieren und Abdunkeln machen dunkler, Negativ multiplizieren, Addieren und Aufhellen machen heller – praktisch für Lichtlecks, Staub-Overlays und Texturen. **Spiegeln** spiegelt das Bild.
+In **Basis**: Eine lineare, Spiegel-, Kreis- oder Rechteck-Maske begrenzt, was von einem Clip sichtbar ist, und **Deckkraft** blendet ihn mit den Ebenen darunter. Der **Mischmodus** legt fest, wie sich der Clip mit ihnen mischt: Multiplizieren und Abdunkeln machen dunkler, Negativ multiplizieren, Addieren und Aufhellen machen heller, Überlagern und Weiches Licht verstärken den Kontrast, Differenz zeigt, wo sich zwei Ebenen unterscheiden – praktisch für Lichtlecks, Staub-Overlays und Texturen. **Spiegeln** spiegelt das Bild.
 
 ## Keyframes
 

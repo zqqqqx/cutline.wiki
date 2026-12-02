@@ -26,6 +26,8 @@ Die Stile **Karaoke** und **Karaoke füllen** heben das Wort hervor, das gerade 
 
 Du kannst auch eine vorhandene `.srt`-Datei importieren oder Untertitel von Hand hinzufügen. Beim Export können die Untertitel ins Bild eingebrannt, als SRT- oder VTT-Datei neben dem Video gespeichert werden, oder beides.
 
+**Untertitel übersetzen …** legt eine zweite Untertitelspur in der anderen Sprache an, Deutsch nach Englisch oder Englisch nach Deutsch. Das läuft auf deinem Computer; beim ersten Mal bietet Cutline das Sprachmodell (etwa 215 MB) unter **Einstellungen → Modelle (lokale KI)** an. Die ursprünglichen Untertitel bleiben, wie sie sind. Lies das Ergebnis einmal durch: Eine kurze Zeile kann falsch herauskommen.
+
 ## Hintergrund entfernen
 
 Wähle einen Clip und öffne **Smart → Freistellen**. Wähle **Person**, und Cutline stellt die Person ohne Greenscreen frei (Videoclips). Für einen echten Greenscreen wähle **Farbe** und such die Farbe mit der Pipette aus – das geht auch bei Bildern.

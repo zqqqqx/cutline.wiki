@@ -4,7 +4,7 @@
 
 ## Color
 
-Select a clip and open **Adjust**:
+Select a clip and open **Adjust**: **Auto** at the top measures the clip and sets brightness, contrast, temperature and tint for you; change them afterwards as you like.
 
 - **Light:** brightness, contrast, highlights, shadows, fade
 - **Color:** saturation, temperature, tint, hue
@@ -29,7 +29,7 @@ Blur, sharpen, pixelate, film grain, VHS, shake and more. Click an effect to app
 
 ## Masks and blending
 
-In **Basic**: a linear, mirror, circle or rectangle mask limits what is visible of a clip, and **Opacity** blends it with the layers below. **Blend mode** decides how the clip mixes with them: Multiply and Darken darken, Screen, Add and Lighten brighten – useful for light leaks, dust overlays and textures. **Flip** mirrors the picture.
+In **Basic**: a linear, mirror, circle or rectangle mask limits what is visible of a clip, and **Opacity** blends it with the layers below. **Blend mode** decides how the clip mixes with them: Multiply and Darken darken, Screen, Add and Lighten brighten, Overlay and Soft light add contrast, Difference shows where two layers differ – useful for light leaks, dust overlays and textures. **Flip** mirrors the picture.
 
 ## Keyframes
 

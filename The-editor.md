@@ -33,6 +33,7 @@ The player shows all layers together, exactly as they will be exported. Click so
 - playback speed, 0.25× to 2×, with sound at its normal pitch. Like the volume, this only changes the preview, not your project or the export
 - aspect ratio of the project (16:9, 9:16 and others)
 - preview quality – **Full**, or lower if your computer is busy
+- scopes: a brightness histogram and an RGB parade of the picture, for judging exposure and color
 - zoom of the picture, a preview in its own window for a second screen, and the large player (<kbd>F</kbd>)
 
 ## Right: the inspector

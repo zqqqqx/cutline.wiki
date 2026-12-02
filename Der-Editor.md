@@ -33,6 +33,7 @@ Der Player zeigt alle Ebenen zusammen, genau so, wie sie exportiert werden. Klic
 - Wiedergabegeschwindigkeit, 0,25× bis 2×, mit Ton in normaler Tonhöhe. Wie die Lautstärke ändert das nur die Vorschau, nicht dein Projekt und nicht den Export
 - das Seitenverhältnis des Projekts (16:9, 9:16 und andere)
 - die Vorschauqualität – **Voll**, oder niedriger, wenn dein Computer ausgelastet ist
+- die Messanzeigen: ein Helligkeits-Histogramm und eine RGB-Parade des Bildes, um Belichtung und Farbe zu beurteilen
 - den Zoom des Bildes, eine Vorschau in einem eigenen Fenster für einen zweiten Bildschirm und den großen Player (<kbd>F</kbd>)
 
 ## Rechts: der Inspektor

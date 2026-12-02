@@ -72,7 +72,7 @@ Wähle unter **Dateigröße** **Höchstens 10 MB** (oder 25, 50, 100 oder deine 
 
 ![Ein 16:9-Projekt, als 9:16 exportiert](https://raw.githubusercontent.com/zqqqqx/cutline/main/docs/images/export-aspect.jpg)
 
-**Seitenverhältnis** macht aus dem Projekt eine Datei in anderer Form, ohne das Projekt selbst anzufassen: 16:9, 9:16, 1:1 oder 4:5. Ein 16:9-Video wird zu einer echten 1080×1920-Datei für TikTok, Shorts oder Reels.
+**Seitenverhältnis** macht aus dem Projekt eine Datei in anderer Form, ohne das Projekt selbst anzufassen: 16:9, 9:16, 1:1 oder 4:5. Ein 16:9-Video wird zu einer echten 1080×1920-Datei für TikTok, Shorts oder Reels. Du kannst mehrere Formen zugleich einschalten: Ein Klick auf Exportieren erzeugt dann je Form eine Datei, zum Beispiel das Projekt, wie es ist, und dazu `Name 9x16.mp4`.
 
 - **Füllen** schneidet die Seiten ab, sodass das Bild den ganzen Rahmen ausfüllt.
 - **Auto-Reframe** füllt den Rahmen wie Füllen, führt den Ausschnitt aber mit der Handlung im Bild mit. Cutline analysiert zuerst die Clips; das dauert einen Moment. Clips, die du selbst schon animiert hast, bleiben, wie sie sind.
