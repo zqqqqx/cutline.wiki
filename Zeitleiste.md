@@ -40,6 +40,8 @@ Wenn du den Abspielkopf ziehst oder die Pfeiltasten gedrückt hältst, siehst du
 
 Ziehe über leeren Raum, um mehrere Clips mit einem Rahmen auszuwählen, oder klicke mit gehaltener <kbd>Strg</kbd>-Taste. <kbd>Strg</kbd>+<kbd>G</kbd> gruppiert die Auswahl, sodass sie sich als Ganzes bewegt.
 
+Ein **Verbund-Clip** geht weiter: Wähle Clips aus, auch auf mehreren Spuren, und wähle **Verbund-Clip erstellen** (<kbd>Alt</kbd>+<kbd>G</kbd>). Sie werden zu einem Clip, den du wie jedes Video verschiebst, kürzt, überblendest, mischst und mit Effekten versiehst. Cutline berechnet seinen Inhalt im Hintergrund; eine Linie am Clip zeigt den Fortschritt. Mit einem Doppelklick öffnest du ihn und bearbeitest ihn innen – die Leiste über der Zeitleiste zeigt, wo du bist, und führt wieder hinaus. **Verbund-Clip auflösen** legt die Clips zurück. Die berechneten Dateien sind groß; **Einstellungen → Leistung** zeigt, wie viel Platz sie belegen, und entfernt die nicht mehr genutzten.
+
 Um das Material eines Clips auszutauschen, halte <kbd>Alt</kbd> und lege eine Datei auf ihm ab, oder klicke den Clip mit rechts an und wähle **Clip ersetzen …**. Der Clip behält Platz, Effekte, Look, Keyframes, Blenden und Übergang. Eine kürzere Datei kürzt den Clip; bei einer längeren behält er seine Länge. Freistell-Masken und anderes, das aus dem alten Material entstanden ist, werden entfernt.
 
 ## Magnet und Einrasten

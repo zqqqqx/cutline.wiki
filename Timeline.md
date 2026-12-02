@@ -40,6 +40,8 @@ Dragging the playhead or holding the arrow keys shows the frames in between; Cut
 
 Drag across empty space to select several clips with a frame, or click with <kbd>Ctrl</kbd> held. <kbd>Ctrl</kbd>+<kbd>G</kbd> groups the selection so it moves as one.
 
+A **compound clip** goes further: select clips, even on several tracks, and choose **Create compound clip** (<kbd>Alt</kbd>+<kbd>G</kbd>). They become one clip that you move, trim, fade, blend and give effects like any video. Cutline renders its content in the background; a line on the clip shows the progress. Double-click it to open it and edit inside – the bar above the timeline shows where you are and takes you back. **Dissolve compound clip** puts the clips back. The renders are large; **Settings → Performance** shows how much space they take and removes the ones no longer used.
+
 To swap the footage of a clip, hold <kbd>Alt</kbd> and drop a file on it, or right-click the clip and choose **Replace clip …**. The clip keeps its place, effects, look, keyframes, fades and transition. A shorter file shortens the clip; a longer one keeps the clip's length. Cut-out masks and other things made from the old footage are removed.
 
 ## Magnet and snapping
