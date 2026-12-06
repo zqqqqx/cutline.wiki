@@ -33,7 +33,7 @@ Die Beat-Erkennung markiert die Beats eines Musikclips. Ist das Einrasten an, ra
 
 ## Einen Sprecherkommentar aufnehmen
 
-Drücke <kbd>R</kbd> oder das Mikrofon-Symbol über den Spuren. Nach einem Countdown nimmt Cutline auf, während das Video läuft, und legt die Aufnahme an dieser Position auf eine Audiospur.
+Drücke <kbd>R</kbd> oder das Mikrofon-Symbol über den Spuren. Nach einem Countdown nimmt Cutline auf, während das Video läuft, und legt die Aufnahme an dieser Position auf eine Audiospur. Solange das Sprachaufnahme-Fenster offen ist, startet und beendet die <kbd>Leertaste</kbd> die Aufnahme.
 
 ## Stock-Musik und Effekte
 

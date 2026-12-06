@@ -33,7 +33,7 @@ Beat detection marks the beats of a music clip; with snapping on, your cuts catc
 
 ## Record a voiceover
 
-Press <kbd>R</kbd> or the microphone icon above the tracks. After a countdown Cutline records while the video plays, and puts the recording on an audio track at that position.
+Press <kbd>R</kbd> or the microphone icon above the tracks. After a countdown Cutline records while the video plays, and puts the recording on an audio track at that position. While the voice-over window is open, <kbd>Space</kbd> starts and stops the recording.
 
 ## Stock music and effects
 

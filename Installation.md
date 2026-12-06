@@ -44,7 +44,7 @@ Captions and background removal use models that run on your computer. They are n
 
 ## Updates
 
-Cutline checks for a new version at startup and shows what changed in plain words. You decide whether to install it. You can switch the check off under **Settings → Updates**.
+Cutline checks for a new version at startup and shows what changed in plain words. When it finds one, the update window opens once by itself; **Later** closes it. You decide whether to install it. **Don't show again** stops the window from opening by itself. You can switch the check and the window off under **Settings → Updates**.
 
 ## Uninstall
 

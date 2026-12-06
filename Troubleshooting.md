@@ -10,7 +10,7 @@ The file covers the last 24 hours. It contains your Cutline version, system, gra
 
 **Report a bug** in the same place sends your own words straight to the developer, with the log and, if you switch it on, an image of the window. Nothing is sent before you click **Send**.
 
-**Error reports** are optional and off by default: **Settings → About Cutline → Send error reports**. A report holds the version, system, the error and the end of the log; file names, paths, project names and user names are removed. A DNS filter that blocks Sentry also blocks these reports.
+**Error reports** are optional and off by default: **Settings → About Cutline → Send error reports**. A report holds the version, system, the error and the end of the log; file names, paths, project names and user names are removed. Each report also carries a random number for this installation, so reports from the same computer can be recognised as belonging together. It is made when the first report is sent, is no name and is derived from nothing on your computer; delete the file `client-id` in Cutline's data folder to get a new one. A DNS filter that blocks Sentry also blocks these reports.
 
 ## Playback
 

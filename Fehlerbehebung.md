@@ -10,7 +10,7 @@ Die Datei deckt die letzten 24 Stunden ab. Sie enthält deine Cutline-Version, d
 
 **Fehler melden** am selben Ort schickt deine eigenen Worte direkt an den Entwickler, mit dem Protokoll und, wenn du es einschaltest, einem Bild des Fensters. Vor deinem Klick auf **Senden** wird nichts verschickt.
 
-**Fehlerberichte** sind optional und standardmäßig aus: **Einstellungen → Über Cutline → Fehlerberichte senden**. Ein Bericht enthält die Version, das System, den Fehler und das Ende des Protokolls; Dateinamen, Pfade, Projektnamen und Benutzernamen werden entfernt. Ein DNS-Filter, der Sentry blockiert, blockiert auch diese Berichte.
+**Fehlerberichte** sind optional und standardmäßig aus: **Einstellungen → Über Cutline → Fehlerberichte senden**. Ein Bericht enthält die Version, das System, den Fehler und das Ende des Protokolls; Dateinamen, Pfade, Projektnamen und Benutzernamen werden entfernt. Jeder Bericht trägt außerdem eine Zufallsnummer für diese Installation, damit Berichte vom selben Computer als zusammengehörig erkannt werden. Sie entsteht beim ersten gesendeten Bericht, ist kein Name und wird aus nichts auf deinem Computer abgeleitet; lösche die Datei `client-id` in Cutlines Datenordner, um eine neue zu bekommen. Ein DNS-Filter, der Sentry blockiert, blockiert auch diese Berichte.
 
 ## Wiedergabe
 

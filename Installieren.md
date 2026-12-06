@@ -44,7 +44,7 @@ Untertitel und Hintergrund entfernen nutzen Modelle, die auf deinem Computer lau
 
 ## Updates
 
-Cutline sucht beim Start nach einer neuen Version und zeigt in einfachen Worten, was sich geändert hat. Du entscheidest, ob du sie installierst. Die Prüfung kannst du unter **Einstellungen → Updates** abschalten.
+Cutline sucht beim Start nach einer neuen Version und zeigt in einfachen Worten, was sich geändert hat. Findet Cutline eine, öffnet sich das Update-Fenster einmal von selbst; **Später** schließt es. Du entscheidest, ob du sie installierst. **Nicht mehr anzeigen** sorgt dafür, dass sich das Fenster nicht mehr von selbst öffnet. Die Prüfung und das Fenster kannst du unter **Einstellungen → Updates** abschalten.
 
 ## Deinstallieren
 
